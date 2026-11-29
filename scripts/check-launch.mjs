@@ -99,6 +99,12 @@ for (const pg of pages) {
   }
   if (TRACKER.test(pg.html) && ds && !TRACKER.test(ds.html)) blocker.push(`${pg.route}: Messwerkzeug eingebunden, die Datenschutzerklärung erwähnt es nicht.`);
 }
+// Lokale Verarbeitung: jede Seite muss die Sicherheitsregel tragen, die Verbindungen und Formulare an fremde Adressen verbietet
+for (const pg of pages) {
+  const csp = (pg.html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]+)"/) || [])[1] || "";
+  for (const regel of ["default-src 'none'", "connect-src 'self'", "form-action 'none'"]) if (!csp.includes(regel)) blocker.push(`${pg.route}: Content Security Policy ohne ${regel} (Seite /ohne-upload/ verspricht das).`);
+  if (!/href="[^"]*ohne-upload\/[^"]*"/.test(pg.html) && !pg.route.includes("ohne-upload")) blocker.push(`${pg.route}: kein Link auf /ohne-upload/ (Hinweis auf lokale Verarbeitung fehlt).`);
+}
 // Jeder Inhabernachweis im Seitenkopf muss in der Datenschutzerklärung stehen (Bing-Tag kam am 16.10.2026 ohne Erwähnung hinzu)
 const NACHWEIS = { "google-site-verification": /Google Search Console/, "msvalidate.01": /Bing Webmaster/, "yandex-verification": /Yandex/, "p:domain_verify": /Pinterest/ };
 for (const [tag, muster] of Object.entries(NACHWEIS)) {

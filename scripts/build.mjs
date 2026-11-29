@@ -128,6 +128,17 @@ for (const p of pages) {
     }
     return `<${tag}${attr || ""}>${out}</${tag}>`;
   });
+  // Content Security Policy: Verbindungen nur zum eigenen Ursprung (connect-src 'self'), keine fremden Server,
+  // keine Formulare. Inline-Skripte nur mit ihrem SHA-256-Wert. So kann auch ein Fehler oder eingeschleuster Code
+  // keine Dateiinhalte an Dritte senden. JSON-LD-Blöcke sind Daten und werden nicht ausgeführt.
+  {
+    const hashes = [...html.matchAll(/<script(?![^>]*\bsrc=)(?![^>]*application\/ld\+json)[^>]*>([\s\S]*?)<\/script>/g)]
+      .map((m) => `'sha256-${createHash("sha256").update(m[1], "utf8").digest("base64")}'`);
+    const csp = ["default-src 'none'", `script-src 'self' ${[...new Set(hashes)].join(" ")}`.trim(), "style-src 'self' 'unsafe-inline'",
+      "img-src 'self' data: blob:", "font-src 'self'", "connect-src 'self'", "worker-src 'self'", "manifest-src 'self'",
+      "base-uri 'none'", "form-action 'none'", "object-src 'none'"].join("; ");
+    html = html.replace('<meta charset="utf-8">', `<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="${csp}">`);
+  }
   const withToc = !!p.path && !p.noindex && !p.file;
   html = headingIds(html, withToc);
   const out = p.file ? join(dist, p.file) : join(dist, p.path, "index.html");
@@ -150,7 +161,7 @@ for (const p of pages) {
 }
 
 // 5) Sitemap, llms.txt, Manifest (Startseite zuerst, Ratgeber in Menüreihenfolge, Rechtliches zuletzt)
-const order = ["", ...GUIDES.map(([p]) => p), "quellen/", "ueber/", "inhalt/", "impressum/", "datenschutz/"];
+const order = ["", ...GUIDES.map(([p]) => p), "ohne-upload/", "quellen/", "ueber/", "inhalt/", "impressum/", "datenschutz/"];
 const rank = (p) => (order.includes(p.path) ? order.indexOf(p.path) : order.length);
 const indexable = pages.filter((p) => !p.noindex).sort((a, b) => rank(a) - rank(b));
 writeFileSync(join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
@@ -170,6 +181,7 @@ const KURZ = [
   ["Wie wandle ich eine LDT-Datei in PDF um?", "LDT-3-Befunde können das PDF des Labors als Anhang enthalten (Obj_0010, Base64 in Feld 6329; KBV LDT 3.2.20, Kap. 11.10). Der Viewer öffnet und speichert es. Ohne Anhang: Reiter „Befunde“ drucken und „Als PDF speichern“ wählen.", "ldt-datei-oeffnen/#pdf"],
   ["Die .ldt-Datei stammt von einem Leuchtenhersteller. Was ist das?", "Eine EULUMDAT-Lichtdatei mit derselben Endung. Sie beschreibt die Lichtverteilung einer Leuchte und gehört in Lichtplanungsprogramme wie DIALux, nicht in die Praxissoftware.", "ldt-datei-oeffnen/#lichtdatei"],
   ["Was ist der Unterschied zwischen Muster 10 und Muster 10A?", "Muster 10 ist der Überweisungsschein für Laboratoriumsuntersuchungen als Auftragsleistung, Muster 10A der Anforderungsschein bei Laborgemeinschaften. Im LDT-3-Auftrag stehen sie als 27 bzw. 28 in Feld 4239 (KBV LDT 3.2.20, Regel E009); abrechnungsbegründend ist nur das Muster, nicht der LDT-Auftrag (KBV FAQ Labordatenkommunikation).", "muster-10-laborauftrag/"],
+  ["Lädt der LDT & BDT Viewer meine Datei hoch?", "Nein. Der Browser liest die Datei mit der File API, ausgewertet wird in einem Web Worker auf dem eigenen Gerät; die Website ist statisch gehostet und erlaubt per Content Security Policy nur Verbindungen zur eigenen Adresse (connect-src 'self'). Zum Testen trotzdem keine echten Patientendaten verwenden, sondern Beispieldateien (Art. 9 und Art. 5 Abs. 1 lit. c DSGVO, § 203 StGB).", "ohne-upload/#technik"],
   ["Was heißt BDT?", "Behandlungsdatentransfer, früher Behandlungsdatenträger: ein xDT-Standard, mit dem Praxissoftware Daten systemunabhängig exportiert, vor allem beim Wechsel des Praxisprogramms (QMS, BDT 3.0 Version 0.96, Kap. 2).", "was-ist-bdt/"],
   ["Was ist KVDT?", "Kassenärztliche Vereinigung-Datentransfer: das xDT-Format, mit dem die Praxis ihre Abrechnungsdaten an die Kassenärztliche Vereinigung überträgt; aktuelle Datensatzbeschreibung der KBV: Version 6.08 vom 24.08.2026.", "xdt-gdt-ldt-bdt/#kvdt"],
   ["Was ist neu in LDT 3.2.20?", "Version 3.2.20 der KBV (13.05.2026, in Kraft seit 01.10.2026) ersetzt 3.2.19: Regel E001 erlaubt in Feld 0001 nun „LDT3.2.20“ (andere Versionen sind eine Warnung), und die erlaubten DMP-Kennzeichen in Feld 4132 (Regel E020) wurden angepasst (Dokumentenhistorie).", "was-ist-ldt/#neu-in-3-2-20"],

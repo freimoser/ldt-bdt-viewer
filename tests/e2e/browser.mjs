@@ -95,7 +95,7 @@ try {
   const mobile = await browser.newPage();
   mobile.setDefaultTimeout(120000);
   await mobile.setViewport({ width: 360, height: 780, isMobile: true, hasTouch: true });
-  const pages = ["", "ldt-datei-oeffnen/", "bdt-datei-oeffnen/", "was-ist-ldt/", "was-ist-bdt/", "ldt-2-vs-ldt-3/", "xdt-gdt-ldt-bdt/", "feldkennungen/", "fehler/", "ldt-datei-beispiel/", "bdt-datei-beispiel/", "glossar/", "inhalt/", "ueber/", "quellen/", "impressum/", "datenschutz/", "gibt-es-nicht/"];
+  const pages = ["", "ldt-datei-oeffnen/", "bdt-datei-oeffnen/", "was-ist-ldt/", "was-ist-bdt/", "ldt-2-vs-ldt-3/", "xdt-gdt-ldt-bdt/", "feldkennungen/", "fehler/", "ldt-datei-beispiel/", "bdt-datei-beispiel/", "glossar/", "inhalt/", "ohne-upload/", "ueber/", "quellen/", "impressum/", "datenschutz/", "gibt-es-nicht/"];
   for (const p of pages) {
     const res = await mobile.goto(BASE + p, { waitUntil: "load" });
     if (p === "") {
@@ -137,6 +137,40 @@ try {
     const name = ok ? await lq.$eval("#fileName", (e) => e.textContent) : "";
     check("Installierte App öffnet Datei aus dem Betriebssystem (launchQueue)", name === "Z01_START.ldt", name);
     await lq.close();
+  }
+
+  // 4d) Nichts verlässt das Gerät: Datei öffnen und alle Netzwerkanfragen mitschneiden
+  {
+    const net = await browser.newPage();
+    await net.goto(BASE, { waitUntil: "networkidle0" });
+    const reqs = [];
+    net.on("request", (r) => reqs.push({ url: r.url(), method: r.method(), post: r.postData() || "" }));
+    const marker = "GEHEIM-PATIENT-" + Date.now();
+    const txt = ["8000" + "8220", "0001LDT3.2.20", "8000" + "8205", "3101" + marker].map((l) => String(l.length - 4 + 9).padStart(3, "0") + l).join("\r\n") + "\r\n";
+    const input = await net.$("#fileInput");
+    const tmp = join(out, "netzwerk-test.ldt");
+    writeFileSync(tmp, txt, "latin1");
+    await input.uploadFile(tmp);
+    await net.waitForSelector("#workspace:not([hidden])");
+    for (const tab of ["struktur", "pruefung", "befunde"]) await tap(net, "#tab-" + tab).catch(() => {});
+    await new Promise((r) => setTimeout(r, 1500));
+    const fremd = reqs.filter((r) => !r.url.startsWith(BASE) && !r.url.startsWith("blob:") && !r.url.startsWith("data:"));
+    const sendend = reqs.filter((r) => r.method !== "GET" || r.post || r.url.includes(marker));
+    check("Datei öffnen: keine Anfrage an fremde Server, nichts gesendet", fremd.length === 0 && sendend.length === 0, `${reqs.length} Anfragen, fremd ${fremd.length}, sendend ${sendend.length}`);
+    // Content Security Policy lässt keine Verbindung zu fremden Servern zu
+    const blockiert = await net.evaluate(async () => { try { await fetch("https://example.org/", { method: "POST", body: "x" }); return false; } catch { return true; } });
+    check("Content Security Policy blockiert Senden an fremde Server", blockiert, blockiert ? "fetch zu example.org abgewiesen" : "fetch ging durch");
+    await net.close();
+  }
+
+  // 4e) Keine CSP-Verstöße auf den Seiten (die Richtlinie blockiert nichts, was die Seite braucht)
+  {
+    const cp = await browser.newPage();
+    const verstoesse = [];
+    cp.on("console", (m) => { if (/Content Security Policy|Refused to/i.test(m.text())) verstoesse.push(m.text().slice(0, 120)); });
+    for (const p of ["", "was-ist-ldt/", "ldt-datei-oeffnen/", "feldkennungen/", "glossar/", "gibt-es-nicht/"]) await cp.goto(BASE + p, { waitUntil: "networkidle0" });
+    check("Keine Verstöße gegen die Content Security Policy", verstoesse.length === 0, verstoesse[0] || "keine");
+    await cp.close();
   }
 
   // 5) Offline
