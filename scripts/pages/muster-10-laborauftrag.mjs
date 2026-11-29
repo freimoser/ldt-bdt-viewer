@@ -1,4 +1,4 @@
-import { href, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt } from "../lib/layout.mjs";
+import { figureHtml, href, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt } from "../lib/layout.mjs";
 
 const path = "muster-10-laborauftrag/";
 const crumbs = [["LDT & BDT Viewer", ""], ["Muster 10 und 10A digital", path]];
@@ -90,7 +90,8 @@ ${heroHtml({
 </tbody></table></div>
 <p>${src("ldt3", "Regeln E009, E050 und K032")}</p>
 <p>Die beiden Felder hängen zusammen: Steht in einem Auftrag in Feld 7303 der Wert 1, muss Feld 4239 den Wert 27 haben; bei 2 muss es 28 sein. ${src("ldt3", "Regel K032")} Wird ein Formular als Datei mitgeschickt, kennzeichnet Feld 9970 im Anhang den Dokumententyp, etwa <code>010</code> für Muster 10 und <code>10A</code> für Muster 10A. ${src("ldt3", "Regel E053")}</p>
-<p>Der Viewer zeigt die Formularart bei jedem LDT-3-Auftrag in der Zeile „Formular“. Ausprobieren können Sie das mit der Beispieldatei <a href="${href("#beispiel=Z01_LDT3_Auftrag.ldt")}">Laborauftrag (Muster 10A)</a>.</p>
+<p>Der Viewer zeigt die Formularart bei jedem LDT-3-Auftrag in der Zeile „Formular“.
+${figureHtml("ldt-viewer-auftrag.webp", "LDT-3-Laborauftrag im LDT & BDT Viewer: Richtung Auftrag von der Praxis an das Labor, angeforderte Untersuchungen Glukose, Hämoglobin und Kreatinin, Abrechnung GKV Laborgemeinschaft und Formular Muster 10A", "Ein LDT-3-Auftrag im Viewer: Die Zeile „Formular“ zeigt Muster 10A, abgeleitet aus Feld 4239 (Beispieldatei mit erfundenen Daten).", 1038, 1004)} Ausprobieren können Sie das mit der Beispieldatei <a href="${href("#beispiel=Z01_LDT3_Auftrag.ldt")}">Laborauftrag (Muster 10A)</a>.</p>
 
 <h2 id="laborgemeinschaft">Was ist eine Laborgemeinschaft?</h2>
 <p>Die LDT-Spezifikation nennt die Laborgemeinschaft als eine Art von Labor: eine Gemeinschaft, die für ihre Mitglieder Leistungen aus Abschnitt 32.2 des EBM bzw. Abschnitt M II der GOÄ erbringen kann. ${src("ldt3", "Kap. 3.5")} Genau für diese Anforderungen gibt es das Muster 10A; Aufträge an einen Laborfacharzt laufen über Muster 10. ${src("ldt3", "Regel E009")}</p>

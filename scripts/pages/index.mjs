@@ -1,4 +1,4 @@
-import { SITE, url, href, esc, faqHtml, faqLd, GUIDES, PERSON_LD } from "../lib/layout.mjs";
+import { figureHtml, SITE, url, href, esc, faqHtml, faqLd, GUIDES, PERSON_LD } from "../lib/layout.mjs";
 import { beispielListe } from "../../src/assets/js/core/beispiele.js";
 
 // Beispielauswahl: drei Schnellknöpfe und die vollständige Liste aus dem Kompendium
@@ -22,7 +22,7 @@ export default {
   path: "",
   // 26.10.2026: eingebettete PDFs, KVDT- und Lichtdatei-Erkennung
   lastmod: "2026-11-25",
-  title: "LDT Viewer für Laborbefunde – LDT & BDT ohne Upload öffnen",
+  title: "LDT Viewer online für Laborbefunde – LDT & BDT ohne Upload",
   description: "Kostenloser LDT Viewer: LDT- und BDT-Dateien öffnen, Laborwerte lesen, eingebettete PDF-Befunde speichern, Fehler finden. Alles im Browser, kein Upload.",
   ogTitle: "LDT & BDT Viewer – Laborbefunde und Praxis-Exporte lesen",
   ogDescription: "LDT-Laborbefunde und BDT-Exporte verständlich anzeigen, prüfen und anonymisieren – direkt im Browser, ohne Upload.",
@@ -190,6 +190,7 @@ ${exampleList}
 <li><strong>Für Praxis-IT und Support:</strong> Sätze, Objekte und Rohzeilen mit Feldkennung, Bedeutung und Länge, Prüfung mit Zeilennummer und Erklärung, Anonymisierung für Support-Anfragen.</li>
 <li><strong>Für Entwickler:</strong> gültige Testdateien und eine Referenz aller Feldkennungen aus den offiziellen Spezifikationen.</li>
 </ul>
+${figureHtml("ldt-viewer-laborbefund.webp", "LDT-Laborbefund im LDT & BDT Viewer: Übersicht mit Dateityp LDT 3.x, Absender Labor, Empfänger Praxis, Zeichensatz und Prüfergebnis, darunter die Werte als Tabelle mit Einheit, Normbereich und Markierung", "So zeigt der Viewer einen LDT-3-Laborbefund: oben Dateityp, Absender, Zeichensatz und Prüfung, darunter die Werte als Tabelle (Beispieldatei mit erfundenen Daten).")}
 <p>Die Feldtabellen stammen aus der LDT-3-Satzbeschreibung 3.2.20 und der Datensatzbeschreibung LDT 5.12 der KBV sowie der BDT-3.0-Satzbeschreibung des QMS. Alle Quellen mit Version und Abrufdatum stehen in der <a href="${href("quellen/")}">Quellenliste</a>.</p>
 </div>
 <div class="card-grid">

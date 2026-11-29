@@ -1,4 +1,4 @@
-import { heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src, href } from "../lib/layout.mjs";
+import { figureHtml, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src, href } from "../lib/layout.mjs";
 
 const path = "xdt-gdt-ldt-bdt/";
 const crumbs = [["LDT & BDT Viewer", ""], ["xDT: GDT, LDT, BDT", path]];
@@ -64,6 +64,7 @@ ${heroHtml({
 </table></div>
 <p>Weil der Aufbau gleich ist, sehen GDT-, LDT- und BDT-Dateien im Texteditor fast identisch aus. Vor allem die Satzarten verraten, welches Format vorliegt. Begriffe wie Satzart, Feldkennung oder Längenangabe erklärt das <a href="${href("glossar/")}">Glossar</a> in je ein bis drei Sätzen.</p>
 
+${figureHtml("bdt-viewer-struktur.webp", "BDT-Datei im Reiter Struktur des LDT & BDT Viewers: Zeilen mit dreistelliger Länge, vierstelliger Feldkennung und Inhalt, gegliedert nach Sätzen", "Derselbe Zeilenaufbau aus Länge, Feldkennung und Inhalt, hier in einem BDT-Export (Beispieldatei mit erfundenen Daten).")}
 <h2>Gemeinsame Feldkennungen</h2>
 <p>Feldkennungen sind in der xDT-Familie prinzipiell gleich benannt und gleich gemeint, Feldkennung 3000 steht zum Beispiel für die Patientennummer. Regeln und erlaubte Werte können sich aber je nach Standard und Satzart unterscheiden. ${src("bdt3", "Kap. 2")}</p>
 <div class="table-wrap"><table>

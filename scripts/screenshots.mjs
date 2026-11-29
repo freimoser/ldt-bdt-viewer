@@ -21,6 +21,11 @@ export const SHOTS = [
   { beispiel: "Z01_LDT3_Befund_auffaellig.ldt", tab: "befunde", file: "ldt-viewer-laborbefund.webp" },
   { beispiel: "Z01_FEHLER_Pruefsumme.ldt", tab: "pruefung", file: "ldt-viewer-pruefung-fehler.webp" },
   { beispiel: "BEISPIEL_BDT_Export.bdt", tab: "struktur", file: "bdt-viewer-struktur.webp" },
+  { beispiel: "BEISPIEL_BDT_Export.bdt", tab: "befunde", file: "bdt-viewer-befunde.webp" },
+  { beispiel: "Z01_LDT3_Auftrag.ldt", tab: "befunde", file: "ldt-viewer-auftrag.webp" },
+  { beispiel: "X01BEFND.LDT", tab: "befunde", file: "ldt2-viewer-befund.webp" },
+  { beispiel: "Z01_LDT3_Befund_unauffaellig.ldt", tab: "struktur", file: "ldt-viewer-struktur.webp" },
+  { beispiel: "Z01_LDT3_Befund_unauffaellig.ldt", tab: "pruefung", file: "ldt-viewer-pruefung-ok.webp" },
 ];
 
 const server = spawn(process.execPath, [join(root, "scripts", "serve.mjs")], { env: { ...process.env, PORT: String(PORT) }, stdio: "ignore" });
@@ -37,6 +42,8 @@ try {
     await page.waitForSelector("#workspace:not([hidden]) #tab-" + s.tab);
     await page.$eval("#tab-" + s.tab, (el) => el.click());
     await page.evaluate(() => document.activeElement && document.activeElement.blur());
+    // Mitlaufender Seitenkopf und Hinweisleiste gehören nicht ins Bild (verdecken sonst die Dateizeile)
+    await page.addStyleTag({ content: ".site-header, .trust-strip { display: none !important; }" });
     await new Promise((r) => setTimeout(r, 600));
     const box = await page.$eval("#workspace", (ws) => {
       const r = ws.getBoundingClientRect(), panel = document.getElementById("panel").getBoundingClientRect();

@@ -1,4 +1,4 @@
-import { heroHtml, breadcrumbLd, faqHtml, faqLd, relatedHtml, ctaHtml, src, href, url, esc, SITE, PERSON_LD } from "../lib/layout.mjs";
+import { figureHtml, heroHtml, breadcrumbLd, faqHtml, faqLd, relatedHtml, ctaHtml, src, href, url, esc, SITE, PERSON_LD } from "../lib/layout.mjs";
 
 const path = "glossar/";
 const crumbs = [["LDT & BDT Viewer", ""], ["Glossar", path]];
@@ -93,6 +93,7 @@ ${TERMS.map((t) => `<dt id="${t.id}">${esc(t.term)}</dt>
 </dl>
 </div>
 ${faqHtml(faq)}
+${figureHtml("ldt-viewer-struktur.webp", "Reiter Struktur im LDT & BDT Viewer mit Satzart 8220, Objekten wie Obj_0032 und Zeilen mit Längenangabe, Feldkennung und Inhalt", "Satz, Objekt, Feldkennung und Längenangabe in einer echten Darstellung: der Reiter „Struktur“ im Viewer (Beispieldatei mit erfundenen Daten).")}
 ${ctaHtml("Begriffe in der eigenen Datei sehen", "Der Viewer zeigt zu jeder Zeile Feldkennung, Bedeutung und Inhalt. Die Datei bleibt auf Ihrem Rechner.")}
 ${relatedHtml(["was-ist-ldt/", "was-ist-bdt/", "xdt-gdt-ldt-bdt/", "feldkennungen/"])}
 </main>`;

@@ -1,4 +1,4 @@
-import { esc, href, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt } from "../lib/layout.mjs";
+import { figureHtml, esc, href, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt } from "../lib/layout.mjs";
 
 // Tabelle am 12.10.2026 korrigiert (BDT-Änderungsmarkierungen, getrennte Wörter); Stand entsprechend
 const STAND = "12.10.2026";
@@ -133,6 +133,7 @@ ${blocks}
 </div>
 
 <div class="prose">
+${figureHtml("ldt-viewer-struktur.webp", "Feldkennungen im Reiter Struktur des LDT & BDT Viewers: Zeilen mit Feldkennungen wie 8000, 0001, 8316 und 0105 und ihrer Bedeutung neben dem Inhalt", "Im Viewer stehen die Bedeutungen aus dieser Tabelle direkt neben jeder Zeile einer geöffneten Datei (Beispieldatei mit erfundenen Daten).")}
 <h2 id="satzarten">Satzarten</h2>
 <p>Die Satzart steht immer im ersten Feld eines Satzes, der Feldkennung 8000.</p>
 ${satzTable("ldt2", "LDT 2 (LDT1014.01)", "ldt2", "Kap. 2.3.1")}

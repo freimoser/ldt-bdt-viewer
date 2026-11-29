@@ -1,4 +1,4 @@
-import { heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt, href, url, esc, SITE, PERSON_LD } from "../lib/layout.mjs";
+import { figureHtml, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt, href, url, esc, SITE, PERSON_LD } from "../lib/layout.mjs";
 import { BEISPIELE } from "../../src/assets/js/core/beispiele.js";
 import { openFile, rowInfo } from "../../src/assets/js/core/xdt.js";
 import { LDT3_OBJECTS } from "../../src/assets/js/core/spec.js";
@@ -142,6 +142,7 @@ ${tableRows}
 <p>Jede Zeile beginnt mit ihrer Länge in Bytes: Inhalt plus 9 (3 Zeichen Länge, 4 Zeichen Feldkennung, 2 Zeichen Zeilenende CR LF). ${src("ldt3", "Kap. 6.4.1")} Zeilen werden zu <strong>Sätzen</strong> zusammengefasst, die mit Feld 8000 beginnen und mit Feld 8001 enden. ${src("ldt3", "Kap. 6.2 und 6.3")} Innerhalb eines Satzes bündeln <strong>Objekte</strong> zusammengehörige Felder, etwa alle Angaben zum Patienten. Ein Objekt beginnt mit Feld 8002 und endet mit Feld 8003. ${src("ldt3", "Kap. 6.3")}</p>
 <p>Ein Befund vom Labor an die Praxis besteht aus drei Satzarten: dem Kopf des Datenpakets (8220), einem Befund je Patient (8205) und dem Abschluss (8221). ${src("ldt3", "Kap. 6.2")} Die Datei muss im Zeichensatz ISO 8859-15 gespeichert sein ${src("ldt3", "Kap. 6.6")}, und ihr Name beginnt mit <code>Z01</code> und endet auf <code>.ldt</code>. ${src("ldt3", "Kap. 6.7")}</p>
 
+${figureHtml("ldt-viewer-struktur.webp", "Reiter Struktur im LDT & BDT Viewer: links der Baum mit Satz 8220 und Objekten wie Kopfdaten Obj_0032 und Sendendes System Obj_0051, rechts die Zeilen mit Länge, Feldkennung, Bedeutung und Inhalt", "Der Reiter „Struktur“ zeigt Sätze und Objekte als Baum und jede Zeile mit Länge, Feldkennung und Bedeutung (Beispieldatei mit erfundenen Daten).")}
 <h2 id="zeile-fuer-zeile">Ein LDT-3-Laborbefund Zeile für Zeile</h2>
 <p>Grundlage ist die Beispieldatei <a href="${href("beispiele/Z01_LDT3_Befund_unauffaellig.ldt")}" download>Z01_LDT3_Befund_unauffaellig.ldt</a> (<a href="${href("#beispiel=Z01_LDT3_Befund_unauffaellig.ldt")}">im Viewer ansehen</a>): ein abgeschlossener Befund für die erfundene Patientin Erika Test-Musterfrau mit sechs Werten im Normbereich, insgesamt ${w.lines} Zeilen. Die Bedeutungen der Felder stammen aus der Feldtabelle und der Regeltabelle der KBV. ${src("ldt3", "Kap. 9 und 10")}</p>
 <p>So lesen Sie die Tabellen: In der mittleren Spalte ist die Feldkennung fett gesetzt; davor steht die Länge, danach der Inhalt. Blasse Zeilen sind reine Struktur: Ein Attribut (z. B. „Kopfdaten“) kündigt ein Objekt an, das mit 8002 beginnt und mit 8003 endet. Dazwischen stehen die eigentlichen Angaben.</p>

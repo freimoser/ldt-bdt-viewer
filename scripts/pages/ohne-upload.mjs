@@ -1,4 +1,4 @@
-import { href, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt, SITE } from "../lib/layout.mjs";
+import { figureHtml, href, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt, SITE } from "../lib/layout.mjs";
 
 // Wie der Viewer Dateien nur lokal verarbeitet und warum trotzdem keine echten Patientendaten zum Testen gehören.
 // Technische Aussagen: gegen den Quellcode geprüft (app.js, engine.js, worker.js, sw.template.js, build.mjs) am 29.11.2026.
@@ -50,6 +50,7 @@ ${heroHtml({
 <p>Auch wenn nichts hochgeladen wird: Sie müssten einer fremden Website vertrauen, deren Code Sie nicht selbst kontrollieren. Laborbefunde und Praxisdaten sind Gesundheitsdaten; ihre Verarbeitung ist nur in engen Ausnahmen erlaubt (Art. 9 DSGVO), und Ärztinnen, Ärzte und ihr Praxisteam unterliegen der Schweigepflicht (§ 203 StGB). Zum Ausprobieren gibt es <a href="${href("ldt-datei-beispiel/")}">LDT-</a> und <a href="${href("bdt-datei-beispiel/")}">BDT-Beispieldateien</a> mit erfundenen Personen. <a href="#rechtliches">Mehr zu den rechtlichen Hintergründen</a></p></div>
 
 <h2 id="technik">So funktioniert es technisch</h2>
+${figureHtml("ohne-upload-ablauf.svg", "Ablaufdiagramm: Auf Ihrem Gerät liest der Browser-Tab die LDT- oder BDT-Datei per File API, ein Web Worker wertet sie aus, Anzeige und Exporte entstehen lokal. Vom Webserver GitHub Pages kommen nur Programmdateien. Verbindungen zu fremden Servern blockiert die Content Security Policy.", "Was wohin fließt: Die Datei bleibt innerhalb des grün umrandeten Geräts; vom Server kommen nur Programmdateien, fremde Server sind gesperrt.", 960, 520)}
 <ol class="steps">
 <li><strong>Datei auswählen:</strong> Wenn Sie eine Datei ins Feld ziehen oder „Datei wählen“ klicken, gibt der Browser der Seite Zugriff auf genau diese Datei. Die Seite liest sie mit der File API als Bytes in den Arbeitsspeicher, ohne sie irgendwohin zu senden. ${src("mdnFileApi")}</li>
 <li><strong>Auswerten im Web Worker:</strong> Erkennung von Format, Version und Zeichensatz, Prüfregeln und Anonymisierung laufen in einem Web Worker, einem Hintergrundprozess desselben Browser-Tabs. Seite und Worker tauschen die Daten per <code>postMessage</code> innerhalb des Browsers aus. ${src("mdnWorker")}</li>

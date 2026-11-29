@@ -1,0 +1,399 @@
+{
+  "stand": "2026-11-29",
+  "seiten": {
+    "/bdt-datei-beispiel/": {
+      "title": "BDT Datei Beispiel: Praxisdaten-Export Zeile für Zeile",
+      "description": "BDT-Beispieldatei zum Download mit erfundenen Daten: Patientenstamm 6100 und Behandlungsdaten 6200 Zeile für Zeile erklärt, dazu ein Fehlerbeispiel.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/bdt-datei-beispiel/",
+      "noindex": false,
+      "h1": "BDT-Datei Beispiel: ein Praxisdaten-Export Zeile für Zeile",
+      "h2": 8,
+      "woerter": 1545,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 10,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "Dataset",
+        "FAQPage"
+      ],
+      "faq": 5,
+      "csp": true
+    },
+    "/bdt-datei-oeffnen/": {
+      "title": "BDT Datei öffnen: Anleitung für Praxissoftware-Exporte",
+      "description": "BDT Datei öffnen und prüfen: Export aus der Praxissoftware im Browser ansehen, Patienten und Umlaute kontrollieren. Mit Checkliste für den Softwarewechsel.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/bdt-datei-oeffnen/",
+      "noindex": false,
+      "h1": "BDT-Datei öffnen: Export aus der Praxissoftware prüfen",
+      "h2": 4,
+      "woerter": 1220,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 9,
+      "schema": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo"
+      ],
+      "faq": 4,
+      "csp": true
+    },
+    "/datenschutz/": {
+      "title": "Datenschutz – LDT & BDT Viewer",
+      "description": "Datenschutzerklärung: Der LDT &amp; BDT Viewer erhebt keine Daten. Dateien werden nur lokal im Browser verarbeitet. Hosting über GitHub Pages.",
+      "canonical": "",
+      "noindex": true,
+      "h1": "Datenschutz",
+      "h2": 10,
+      "woerter": 837,
+      "bilder": 0,
+      "bilderOhneAlt": 0,
+      "interneLinks": 4,
+      "schema": [
+        "BreadcrumbList"
+      ],
+      "faq": 0,
+      "csp": true
+    },
+    "/fehler/": {
+      "title": "LDT Datei Fehler: Meldungen, Ursachen und Lösungen",
+      "description": "LDT Datei Fehler verstehen: echte Meldungen zu Zeichensatz, Längenangabe, Pflichtfeld, Version und Prüfsumme 9300, jeweils mit Ursache und Lösung.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/fehler/",
+      "noindex": false,
+      "h1": "Fehler in LDT-Dateien: Meldungen, Ursachen, Lösungen",
+      "h2": 5,
+      "woerter": 2042,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 18,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faq": 3,
+      "csp": true
+    },
+    "/feldkennungen/": {
+      "title": "LDT Feldkennungen: Referenz für LDT 2, LDT 3 und BDT",
+      "description": "Alle 788 Feldkennungen aus LDT 2 (KBV 5.12), LDT 3.2.20 und BDT 3.0 als durchsuchbare Tabelle mit Bedeutung, Länge, Typ und Satzarten.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/feldkennungen/",
+      "noindex": false,
+      "h1": "LDT Feldkennungen: Referenz für LDT 2, LDT 3 und BDT",
+      "h2": 5,
+      "woerter": 22132,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 8,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faq": 4,
+      "csp": true
+    },
+    "/glossar/": {
+      "title": "LDT- und BDT-Glossar: Fachbegriffe der xDT-Formate",
+      "description": "Glossar zu LDT, BDT, GDT und KVDT: Satzart, Feldkennung, Objekt, Prüfsumme, Grenzwertindikator und weitere Begriffe kurz erklärt, jeweils mit Quelle.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/glossar/",
+      "noindex": false,
+      "h1": "Glossar: Fachbegriffe rund um LDT- und BDT-Dateien",
+      "h2": 2,
+      "woerter": 1360,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 12,
+      "schema": [
+        "BreadcrumbList",
+        "DefinedTermSet",
+        "FAQPage",
+        "WebPage"
+      ],
+      "faq": 2,
+      "csp": true
+    },
+    "/impressum/": {
+      "title": "Impressum – LDT & BDT Viewer",
+      "description": "Impressum des LDT &amp; BDT Viewers: Angaben gemäß § 5 DDG, Kontakt und Verantwortlicher für den Inhalt.",
+      "canonical": "",
+      "noindex": true,
+      "h1": "Impressum",
+      "h2": 8,
+      "woerter": 171,
+      "bilder": 0,
+      "bilderOhneAlt": 0,
+      "interneLinks": 2,
+      "schema": [
+        "BreadcrumbList"
+      ],
+      "faq": 0,
+      "csp": true
+    },
+    "/": {
+      "title": "LDT Viewer online für Laborbefunde – LDT & BDT ohne Upload",
+      "description": "Kostenloser LDT Viewer: LDT- und BDT-Dateien öffnen, Laborwerte lesen, eingebettete PDF-Befunde speichern, Fehler finden. Alles im Browser, kein Upload.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/",
+      "noindex": false,
+      "h1": "LDT- und BDT-Dateien öffnen, lesen und prüfen",
+      "h2": 5,
+      "woerter": 1467,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 30,
+      "schema": [
+        "FAQPage",
+        "WebApplication",
+        "WebSite"
+      ],
+      "faq": 6,
+      "csp": true
+    },
+    "/inhalt/": {
+      "title": "Alle Seiten und Themen – LDT & BDT Viewer",
+      "description": "Inhaltsübersicht des LDT &amp; BDT Viewers: alle Anleitungen, Erklärseiten, Beispieldateien und Referenzen mit direkten Links zu jedem Abschnitt.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/inhalt/",
+      "noindex": false,
+      "h1": "Alle Seiten und Themen im Überblick",
+      "h2": 5,
+      "woerter": 1078,
+      "bilder": 0,
+      "bilderOhneAlt": 0,
+      "interneLinks": 22,
+      "schema": [
+        "BreadcrumbList",
+        "CollectionPage"
+      ],
+      "faq": 0,
+      "csp": true
+    },
+    "/kbv-pruefmodul-testdateien/": {
+      "title": "KBV-Prüfmodul und Testdateien für LDT 3 (XPM-LDK)",
+      "description": "Wo es das KBV-Prüfmodul XPM-LDK und die offiziellen LDT-3-Testdateien gibt, wofür sie gedacht sind und was der LDT &amp; BDT Viewer anders macht.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/kbv-pruefmodul-testdateien/",
+      "noindex": false,
+      "h1": "KBV-Prüfmodul und KBV-Testdateien für LDT 3",
+      "h2": 6,
+      "woerter": 837,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 6,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faq": 4,
+      "csp": true
+    },
+    "/ldt-2-vs-ldt-3/": {
+      "title": "LDT 3 Unterschied LDT 2: Vergleich und Umstellung",
+      "description": "Unterschied LDT 3 und LDT 2: Satzarten, 8001 statt Satzlänge 8100, Objekte, ISO 8859-15, SHA-1-Prüfsumme 9300, Zertifizierung und Umstellung.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/ldt-2-vs-ldt-3/",
+      "noindex": false,
+      "h1": "LDT 3 und LDT 2: Unterschiede im Vergleich",
+      "h2": 4,
+      "woerter": 1511,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 7,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faq": 4,
+      "csp": true
+    },
+    "/ldt-datei-beispiel/": {
+      "title": "LDT Datei Beispiel: Laborbefund Zeile für Zeile erklärt",
+      "description": "LDT-Beispieldateien zum Download (LDT 3 und LDT 2): Befund, Auftrag, Teilbefund und Fehlerbeispiele, ein Laborbefund Zeile für Zeile erklärt.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/ldt-datei-beispiel/",
+      "noindex": false,
+      "h1": "LDT-Datei Beispiel: ein Laborbefund Zeile für Zeile",
+      "h2": 8,
+      "woerter": 4184,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 25,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "Dataset",
+        "FAQPage"
+      ],
+      "faq": 5,
+      "csp": true
+    },
+    "/ldt-datei-oeffnen/": {
+      "title": "LDT Datei öffnen: Laborbefund online lesen, auch als PDF",
+      "description": "LDT Datei öffnen in 7 Schritten: Laborbefund im Browser ansehen, eingebettetes PDF speichern, Fehler prüfen. Mit Checkliste, wenn ein Befund nicht ankommt.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/ldt-datei-oeffnen/",
+      "noindex": false,
+      "h1": "LDT-Datei öffnen: Laborbefund lesen und prüfen",
+      "h2": 8,
+      "woerter": 2156,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 7,
+      "schema": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo"
+      ],
+      "faq": 6,
+      "csp": true
+    },
+    "/muster-10-laborauftrag/": {
+      "title": "Muster 10 und 10A: ausfüllen und digital per LDT 3",
+      "description": "Muster 10 und 10A richtig ausfüllen und digital per LDT übermitteln: die Regeln der KBV, die Formularart in Feld 4239 und was abrechnungsrelevant ist.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/muster-10-laborauftrag/",
+      "noindex": false,
+      "h1": "Muster 10 und Muster 10A: ausfüllen und digital per LDT 3 übermitteln",
+      "h2": 7,
+      "woerter": 1459,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 6,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faq": 5,
+      "csp": true
+    },
+    "/neuigkeiten/": {
+      "title": "Neuigkeiten zu LDT, BDT und KVDT: Versionen und Termine",
+      "description": "Was sich bei LDT, KVDT und den Werkzeugen der KBV ändert: neue Versionen, Termine und Prüfmodule, jeweils mit Datum und Quelle. Auch als Feed.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/neuigkeiten/",
+      "noindex": false,
+      "h1": "Neuigkeiten zu LDT, BDT und KVDT",
+      "h2": 4,
+      "woerter": 306,
+      "bilder": 0,
+      "bilderOhneAlt": 0,
+      "interneLinks": 5,
+      "schema": [
+        "BreadcrumbList",
+        "CollectionPage"
+      ],
+      "faq": 0,
+      "csp": true
+    },
+    "/ohne-upload/": {
+      "title": "Ohne Upload: So bleibt Ihre Datei im Browser",
+      "description": "Wie der LDT &amp; BDT Viewer Dateien nur im Browser liest, wie Sie das selbst prüfen und warum zum Testen trotzdem keine echten Patientendaten gehören.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/ohne-upload/",
+      "noindex": false,
+      "h1": "Ohne Upload: So bleibt Ihre Datei im Browser",
+      "h2": 6,
+      "woerter": 1369,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 8,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faq": 5,
+      "csp": true
+    },
+    "/quellen/": {
+      "title": "Quellen: Spezifikationen für LDT, BDT, GDT und KVDT",
+      "description": "Alle Quellen des LDT &amp; BDT Viewers mit Version, Link und Abrufdatum: KBV LDT 3.2.20 und LDT 5.12, QMS BDT 3.0, Uni Gießen, GDT 2.1, und was fehlt.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/quellen/",
+      "noindex": false,
+      "h1": "Quellen: Spezifikationen hinter dem LDT & BDT Viewer",
+      "h2": 4,
+      "woerter": 1177,
+      "bilder": 0,
+      "bilderOhneAlt": 0,
+      "interneLinks": 4,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "faq": 0,
+      "csp": true
+    },
+    "/ueber/": {
+      "title": "Über den LDT & BDT Viewer: Quellen, Prüfung, Grenzen",
+      "description": "Wer den LDT &amp; BDT Viewer betreibt, auf welchen Spezifikationen er beruht, wie er vor jeder Veröffentlichung geprüft wird und wo seine Grenzen liegen.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/ueber/",
+      "noindex": false,
+      "h1": "Über diese Website: Quellen, Prüfung und Grenzen",
+      "h2": 7,
+      "woerter": 604,
+      "bilder": 0,
+      "bilderOhneAlt": 0,
+      "interneLinks": 4,
+      "schema": [
+        "AboutPage",
+        "BreadcrumbList"
+      ],
+      "faq": 0,
+      "csp": true
+    },
+    "/was-ist-bdt/": {
+      "title": "BDT-Datei: Behandlungsdatenträger erkennen und öffnen",
+      "description": "BDT-Datei aus der Praxissoftware erkennen und öffnen: Behandlungsdatenträger erklärt, Export beim Praxiswechsel, Dateiaufbau mit Beispielen und Grenzen.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/was-ist-bdt/",
+      "noindex": false,
+      "h1": "BDT-Datei (Behandlungsdatenträger): erkennen, öffnen, verstehen",
+      "h2": 6,
+      "woerter": 1619,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 8,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faq": 6,
+      "csp": true
+    },
+    "/was-ist-ldt/": {
+      "title": "LDT Labordatenträger: Definition, Versionen, Ablauf",
+      "description": "LDT (Labordatenträger, auch Labordatentransfer genannt) erklärt: KBV-Standard für Laboraufträge und Befunde, Versionen, Satzarten und Dateiaufbau.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/was-ist-ldt/",
+      "noindex": false,
+      "h1": "LDT (Labordatenträger): Definition, Versionen und Ablauf",
+      "h2": 6,
+      "woerter": 1730,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 9,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faq": 6,
+      "csp": true
+    },
+    "/xdt-gdt-ldt-bdt/": {
+      "title": "xDT Schnittstelle: GDT, LDT, BDT und KVDT im Überblick",
+      "description": "xDT-Schnittstelle erklärt: GDT, LDT, BDT und die KVDT-Abrechnung im Vergleich, gemeinsamer Zeilenaufbau und wie Sie das Format einer Datei erkennen.",
+      "canonical": "https://freimoser.github.io/ldt-bdt-viewer/xdt-gdt-ldt-bdt/",
+      "noindex": false,
+      "h1": "xDT-Schnittstelle: GDT, LDT, BDT und KVDT im Überblick",
+      "h2": 8,
+      "woerter": 1776,
+      "bilder": 1,
+      "bilderOhneAlt": 0,
+      "interneLinks": 11,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faq": 5,
+      "csp": true
+    }
+  }
+}
