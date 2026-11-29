@@ -74,6 +74,13 @@ export const Q = {
   kbvVordrucke: { t: "KBV, Erläuterungen zur Vereinbarung über Vordrucke für die vertragsärztliche Versorgung (Stand Januar 2026)", u: "https://www.kbv.de/documents/infothek/rechtsquellen/bundesmantelvertrag/anlage-02-vordruckvereinbarung/02_Erlaeuterungen.pdf" },
   filextBdt: { t: "filext.com: Dateiendung BDT", u: "https://filext.com/de/dateiendung/BDT" },
   freimoserDe: { t: "freimoser.de, Über mich und FAQ", u: "https://freimoser.de/" },
+  mdnFileApi: { t: "MDN Web Docs: File API", u: "https://developer.mozilla.org/de/docs/Web/API/File_API" },
+  mdnWorker: { t: "MDN Web Docs: Web Workers API", u: "https://developer.mozilla.org/de/docs/Web/API/Web_Workers_API" },
+  mdnCsp: { t: "MDN Web Docs: Content-Security-Policy connect-src", u: "https://developer.mozilla.org/de/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/connect-src" },
+  mdnExtensions: { t: "MDN Web Docs: Content Scripts von Browser-Erweiterungen", u: "https://developer.mozilla.org/de/docs/Mozilla/Add-ons/WebExtensions/Content_scripts" },
+  ghPages: { t: "GitHub Docs: Was ist GitHub Pages?", u: "https://docs.github.com/de/pages/getting-started-with-github-pages/what-is-github-pages" },
+  dsgvo: { t: "Datenschutz-Grundverordnung (EU) 2016/679, EUR-Lex", u: "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679" },
+  stgb203: { t: "§ 203 StGB, gesetze-im-internet.de", u: "https://www.gesetze-im-internet.de/stgb/__203.html" },
   kvdt: { t: "KBV, Datensatzbeschreibung KVDT Version 6.08 (24.08.2026)", u: "https://update.kbv.de/ita-update/Abrechnung/KBV_ITA_VGEX_Datensatzbeschreibung_KVDT.pdf" },
   eulumdatFormat: { t: "Paul Bourke, ldt EULUMDAT File Format (2021)", u: "https://paulbourke.net/dataformats/ldt/" },
 };
@@ -200,9 +207,9 @@ export const SECTIONS = [
   ["Anleitungen", ["ldt-datei-oeffnen/", "bdt-datei-oeffnen/", "fehler/", "kbv-pruefmodul-testdateien/"]],
   ["Wissen", ["was-ist-ldt/", "was-ist-bdt/", "ldt-2-vs-ldt-3/", "muster-10-laborauftrag/", "xdt-gdt-ldt-bdt/", "glossar/", "neuigkeiten/"]],
   ["Beispieldateien", ["ldt-datei-beispiel/", "bdt-datei-beispiel/"]],
-  ["Über diese Website", ["ueber/", "quellen/", "inhalt/", "impressum/", "datenschutz/"]],
+  ["Über diese Website", ["ohne-upload/", "ueber/", "quellen/", "inhalt/", "impressum/", "datenschutz/"]],
 ];
-const LABELS = { "": "LDT & BDT Viewer", ...Object.fromEntries(GUIDES.map(([p, l]) => [p, l])), "ueber/": "Über diese Website", "quellen/": "Quellen", "inhalt/": "Alle Seiten", "impressum/": "Impressum", "datenschutz/": "Datenschutz", "neuigkeiten/": "Neuigkeiten" };
+const LABELS = { "": "LDT & BDT Viewer", ...Object.fromEntries(GUIDES.map(([p, l]) => [p, l])), "ohne-upload/": "Ohne Upload: so funktioniert’s", "ueber/": "Über diese Website", "quellen/": "Quellen", "inhalt/": "Alle Seiten", "impressum/": "Impressum", "datenschutz/": "Datenschutz", "neuigkeiten/": "Neuigkeiten" };
 
 function footer() {
   return `<footer class="site-footer">
@@ -215,8 +222,14 @@ ${TOOLS.map(([p, l]) => `<li><a href="https://freimoser.github.io/${p}/">${esc(l
 <li><a href="https://freimoser.de/">Über den Entwickler</a></li>
 </ul></div>
 </div>
-<p class="site-footer-note">Kein Medizinprodukt · Dateien bleiben in Ihrem Browser · keine Cookies, kein Tracking, kein Upload</p>
+<p class="site-footer-note">Kein Medizinprodukt · <a href="${href("ohne-upload/")}">Dateien bleiben in Ihrem Browser</a> · keine Cookies, kein Tracking, kein Upload · <a href="${href("ohne-upload/#warnung")}">zum Testen keine echten Patientendaten</a></p>
 </footer>`;
+}
+
+// Hinweisleiste unter dem Kopf jeder Seite: wie die Datei lokal bleibt und dass zum Testen keine echten Patientendaten gehören
+function trustStrip(path) {
+  if (path === "ohne-upload/") return "";
+  return `<aside class="trust-strip" aria-label="Datenschutz-Hinweis"><p><span class="trust-ok"><span class="dot" aria-hidden="true"></span><a href="${href("ohne-upload/")}">Ihre Datei verlässt Ihren Browser nicht – so funktioniert’s</a></span><span class="trust-warn">Zum Testen bitte keine echten Patientendaten</span></p></aside>`;
 }
 
 export function breadcrumbHtml(items) {
@@ -257,7 +270,7 @@ ${items.map(([p, l, d]) => `<a class="card-link" href="${href(p)}"><h3>${esc(l)}
 }
 
 export function ctaHtml(title = "Datei jetzt ansehen", text = "Öffnen Sie Ihre LDT- oder BDT-Datei im Viewer. Die Datei bleibt auf Ihrem Rechner.") {
-  return `<div class="cta-box"><p><strong>${esc(title)}</strong>${esc(text)}</p><a class="btn btn-primary btn-lg" href="${href()}">Zum LDT &amp; BDT Viewer</a></div>`;
+  return `<div class="cta-box"><p><strong>${esc(title)}</strong>${esc(text)}</p><a class="btn btn-primary btn-lg" href="${href()}">Zum LDT &amp; BDT Viewer</a><p class="cta-note"><a href="${href("ohne-upload/")}">Wie die Datei im Browser bleibt</a> · zum Ausprobieren bitte <a href="${href("ldt-datei-beispiel/")}">Beispieldateien</a> statt echter Patientendaten</p></div>`;
 }
 
 export function page(p) {
@@ -267,6 +280,7 @@ ${head(p)}
 <body>
 <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 ${nav(p.path)}
+${trustStrip(p.path)}
 <div class="page ${p.pageClass || "page-content"}">
 ${p.body}
 ${footer()}

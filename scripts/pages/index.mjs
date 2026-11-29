@@ -103,6 +103,8 @@ export default {
 <li>Der Quellcode ist offen: <a href="${SITE.repo}">github.com/freimoser/ldt-bdt-viewer</a>.</li>
 </ol>
 </details>
+<p><a href="${href("ohne-upload/")}">Wie das technisch funktioniert</a></p>
+<p class="privacy-warn"><strong>Zum Ausprobieren bitte keine echten Patientendaten</strong> – nehmen Sie die Beispieldateien unten. Gesundheitsdaten sind besonders geschützt (Art. 9 DSGVO), und Sie müssten einer fremden Website vertrauen. <a href="${href("ohne-upload/#rechtliches")}">Warum</a></p>
 </div>
 </div>
 <div class="examples" role="group" aria-label="Beispieldateien">

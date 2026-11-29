@@ -451,3 +451,19 @@ tbody tr:last-child td { border-bottom: none; }
 .news-item { padding: 0.25rem 0 0.75rem; border-bottom: 1px solid var(--border); }
 .news-item h2 { font-size: 1.15rem; }
 .news-item time { color: var(--accent-hover); }
+
+/* Hinweisleiste unter dem Kopf: lokal verarbeitet, aber zum Testen keine echten Patientendaten */
+.trust-strip { border-bottom: 1px solid var(--border); background: var(--bg-soft); font-size: 0.86rem; }
+.trust-strip p { max-width: 1080px; margin: 0 auto; padding: 0.4rem 1.25rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; align-items: center; }
+.trust-ok { display: inline-flex; align-items: center; gap: 0.45rem; }
+.trust-ok .dot { background: var(--ok); }
+.trust-ok a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+.trust-warn { color: var(--warn); font-weight: 600; }
+.trust-warn::before { content: "⚠ "; }
+.cta-box .cta-note { flex-basis: 100%; max-width: none; font-size: 0.86rem; }
+.cta-note a, .site-footer-note a { text-decoration: underline; text-underline-offset: 2px; }
+.callout-warn { background: var(--warn-bg); border-color: rgba(251, 191, 36, 0.5); }
+.callout-warn .callout-title { color: var(--warn); }
+.privacy-box .privacy-warn { margin-top: 0.5rem; font-size: 0.92rem; }
+.privacy-box .privacy-warn strong { color: var(--warn); }
+@media (max-width: 600px) { .trust-strip p { padding: 0.35rem 1rem; } }
