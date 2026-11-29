@@ -1,4 +1,4 @@
-import { heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src, href } from "../lib/layout.mjs";
+import { figureHtml, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src, href } from "../lib/layout.mjs";
 
 const path = "was-ist-bdt/";
 const crumbs = [["LDT & BDT Viewer", ""], ["Was ist BDT?", path]];
@@ -128,6 +128,7 @@ ${heroHtml({
 <p>${src("bdt3", "Kap. 8.1")}</p>
 <p>Die Feldkennungen sind in der xDT-Familie grundsätzlich gleich: 3101 ist auch in LDT und GDT der Nachname. ${src("bdt3", "Kap. 2")} Wie die Formate zusammenhängen, zeigt der <a href="${href("xdt-gdt-ldt-bdt/")}">Überblick über die xDT-Schnittstelle</a>; einzelne Kennungen finden Sie in der Referenz <a href="${href("feldkennungen/")}">Feldkennungen</a>.</p>
 
+${figureHtml("bdt-viewer-befunde.webp", "BDT-Export im LDT & BDT Viewer: Dateityp BDT im klassischen Aufbau mit Satzlänge in Feld 8100, Richtung Export aus einer Praxissoftware, zwei Patienten mit Laborwerten als Tabelle", "Ein BDT-Export im Viewer: Er erkennt den klassischen Aufbau und zeigt die enthaltenen Befunde je Patient (Beispieldatei mit erfundenen Daten).")}
 <h2>Grenzen von BDT</h2>
 <ul>
 <li><strong>Öffentlich nur Version 0.96:</strong> Der QMS hat BDT 3 im September 2017 zur Implementierung freigegeben. ${src("aerzteblattBdt", "", STAND)} Öffentlich abrufbar ist aber nur die archivierte Version 0.96 vom 01.03.2015 mit dem Status „Freigabe für Testimplementierungen“, die der QMS damals „noch nicht zur Anwendung empfohlen“ hat. ${src("bdt3", "S. 2")} Alle BDT-3.0-Angaben dieser Website beruhen auf Version 0.96; in der freigegebenen Fassung können Einzelheiten abweichen.</li>

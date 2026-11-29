@@ -1,4 +1,4 @@
-import { href, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt } from "../lib/layout.mjs";
+import { figureHtml, href, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt } from "../lib/layout.mjs";
 
 const path = "kbv-pruefmodul-testdateien/";
 const crumbs = [["LDT & BDT Viewer", ""], ["KBV-Prüfmodul und Testdateien", path]];
@@ -87,6 +87,7 @@ ${TESTDATEIEN.map(([f, a]) => `<tr><td><code>${f}</code></td><td>${a}</td></tr>`
 </tbody></table></div>
 <p>${src("kbvLdk", "Archiv vom 02.09.2026", ABRUF)} Fünf der Befund-Dateien bringen den Laborbefund als eingebettetes PDF mit. Im <a href="${href()}">Viewer</a> erscheint es mit „Öffnen“ und „Speichern“; wie das funktioniert, steht unter <a href="${href("ldt-datei-oeffnen/#pdf")}">LDT-Datei in PDF umwandeln</a>. Eigene Beispieldateien mit erfundenen Daten und Fehlerbeispielen bietet diese Website unter <a href="${href("ldt-datei-beispiel/")}">LDT-Beispieldateien</a>; sie stehen unter CC0 und dürfen frei verwendet werden.</p>
 
+${figureHtml("ldt-viewer-pruefung-ok.webp", "Reiter Prüfung im LDT & BDT Viewer: Keine Fehler gefunden, geprüft wurden Zeilenaufbau, Zeichensatz, Satzarten und Reihenfolge, Pflichtfelder, Feldlängen, Feldtypen, erlaubte Werte, Version, Objektverschachtelung und Prüfsumme 9300", "Die Prüfung des Viewers an einem gültigen LDT-3-Befund. Sie hilft beim Eingrenzen, ersetzt das KBV-Prüfmodul aber nicht (Beispieldatei mit erfundenen Daten).", 1038, 668)}
 <h2 id="unterschied">Prüfmodul oder Viewer: wofür was?</h2>
 <div class="table-wrap"><table>
 <caption>KBV-Prüfmodul und LDT &amp; BDT Viewer im Vergleich</caption>

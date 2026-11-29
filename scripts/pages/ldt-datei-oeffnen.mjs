@@ -2,7 +2,7 @@ import { href, heroHtml, breadcrumbLd, howToLd, stepsHtml, faqHtml, faqLd, relat
 
 const path = "ldt-datei-oeffnen/";
 const crumbs = [["LDT & BDT Viewer", ""], ["LDT-Datei öffnen", path]];
-const title = "LDT Datei öffnen: Anleitung für Laborbefunde (kostenlos)";
+const title = "LDT Datei öffnen: Laborbefund online lesen, auch als PDF";
 const description = "LDT Datei öffnen in 7 Schritten: Laborbefund im Browser ansehen, eingebettetes PDF speichern, Fehler prüfen. Mit Checkliste, wenn ein Befund nicht ankommt.";
 
 const steps = [

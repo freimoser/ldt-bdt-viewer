@@ -1,4 +1,4 @@
-import { heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src, href } from "../lib/layout.mjs";
+import { figureHtml, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src, href } from "../lib/layout.mjs";
 
 const path = "ldt-2-vs-ldt-3/";
 const crumbs = [["LDT & BDT Viewer", ""], ["LDT 2 vs. LDT 3", path]];
@@ -59,6 +59,7 @@ ${heroHtml({
 <p>${src("ldt2")} ${src("ldt3")} ${src("faq", "Kap. 2")}</p>
 <p>Alle Kennungen aus der Tabelle mit Länge und Typ finden Sie in der Referenz <a href="${href("feldkennungen/")}">Feldkennungen</a>.</p>
 
+${figureHtml("ldt2-viewer-befund.webp", "LDT-2-Laborbefund im LDT & BDT Viewer: Dateityp LDT 2.x mit Version LDT1014.01, Zeichensatz IBM-Codepage 437 laut Feld 9106, vier Laborwerte mit Markierungen erhöht und erniedrigt", "Ein LDT-2-Befund im Viewer: Anders als in LDT 3 steht der Zeichensatz in der Datei selbst, hier Codepage 437 in Feld 9106 (Beispieldatei mit erfundenen Daten).")}
 <h2>Umstellung von LDT 2 auf LDT 3</h2>
 <h3>Was sich für die Praxis ändert</h3>
 <ul>

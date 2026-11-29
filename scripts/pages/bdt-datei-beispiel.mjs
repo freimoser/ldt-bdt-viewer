@@ -1,4 +1,4 @@
-import { heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt, href, url, esc, SITE, PERSON_LD } from "../lib/layout.mjs";
+import { figureHtml, heroHtml, breadcrumbLd, articleLd, faqHtml, faqLd, relatedHtml, ctaHtml, src as srcAt, href, url, esc, SITE, PERSON_LD } from "../lib/layout.mjs";
 import { BEISPIELE } from "../../src/assets/js/core/beispiele.js";
 import { openFile, rowInfo } from "../../src/assets/js/core/xdt.js";
 
@@ -106,6 +106,7 @@ ${w.behandlung}
 <pre><code>${w.raw}</code></pre>
 </details>
 
+${figureHtml("bdt-viewer-struktur.webp", "Die BDT-Beispieldatei im Reiter Struktur des LDT & BDT Viewers: Sätze mit Satzlänge in Feld 8100 und Zeilen mit Länge, Feldkennung, Bedeutung und Inhalt", "Dieselbe Beispieldatei im Viewer: Der Reiter „Struktur“ zeigt jede Zeile mit Länge, Feldkennung und Bedeutung (erfundene Daten).")}
 <h2 id="unterschiede">Was bei BDT anders ist als bei LDT</h2>
 <ul>
 <li><strong>Datum:</strong> BDT schreibt TTMMJJJJ ${src("bdt3", "Feld 3103, S. 71")}, LDT 3 dagegen JJJJMMTT. ${src("ldt3", "Feld 3103")}</li>

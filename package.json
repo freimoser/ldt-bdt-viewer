@@ -11,7 +11,8 @@
     "check:launch": "node scripts/check-launch.mjs",
     "icons": "node scripts/gen-icons.mjs",
     "screenshots": "node scripts/screenshots.mjs",
-    "og": "node scripts/og-images.mjs"
+    "og": "node scripts/og-images.mjs",
+    "seo:baseline": "node scripts/seo-baseline.mjs"
   },
   "license": "MIT"
 }
