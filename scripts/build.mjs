@@ -282,7 +282,7 @@ function toText(html) {
     .replace(/[ \t]+/g, " ").replace(/\n +/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
 }
 const full = indexable.filter((p) => p.path !== "").map((p) => `---\nQuelle: ${url(p.path)}\nStand: ${(p.lastmod || SITE.updated).split("-").reverse().join(".")}\n\n${toText(p.html)}`).join("\n\n");
-writeFileSync(join(dist, "llms-full.txt"), `# ${SITE.name} – Volltext der Fachseiten\n\n> Erzeugt aus den Seiten von ${url()}. Jede Faktenaussage nennt im Text Quelle und Abrufdatum.\n\n${full}\n`);
+writeFileSync(join(dist, "llms-full.txt"), `# ${SITE.name}: Volltext der Fachseiten\n\n> Erzeugt aus den Seiten von ${url()}. Jede Faktenaussage nennt im Text Quelle und Abrufdatum.\n\n${full}\n`);
 
 writeFileSync(join(dist, "site.webmanifest"), JSON.stringify({
   id: SITE.base,

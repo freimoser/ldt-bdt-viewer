@@ -22,7 +22,7 @@ ${heroHtml({
 <p>Betreiber und Verantwortlicher ist ${esc(LEGAL.operator)}; Anschrift und Kontakt stehen im <a href="${href("impressum/")}">Impressum</a>. Die Website ist kein Angebot eines Praxissoftware-Herstellers, eines Labors oder der KBV und finanziert sich nicht über Werbung. Sie setzt keine Cookies und misst nichts (<a href="${href("datenschutz/")}">Datenschutz</a>).</p>
 
 <h2 id="autor">Über den Autor</h2>
-<p>${esc(LEGAL.operator)} arbeitet hauptberuflich als VP Data Analytics &amp; Automation und baut daneben kostenlose Werkzeuge, die medizinische Datenformate direkt im Browser lesbar machen: neben LDT und BDT auch GDT, HL7 v2, FHIR, HL7 CDA und DICOM. Allen gemeinsam ist das Prinzip dieser Website: Die Datei verlässt das eigene Gerät nicht. ${src("freimoserDe", "Startseite, „Wer ich bin“ und FAQ", "25.11.2026")}</p>
+<p>${esc(LEGAL.operator)} arbeitet hauptberuflich als VP Data Analytics &amp; Automation und baut daneben kostenlose Werkzeuge, die medizinische Datenformate direkt im Browser lesbar machen: neben LDT und BDT auch GDT, HL7 v2, FHIR, HL7 CDA und DICOM. Bei allen bleibt die Datei auf dem eigenen Gerät. ${src("freimoserDe", "Startseite, „Wer ich bin“ und FAQ", "25.11.2026")}</p>
 <p>Profile: <a href="https://freimoser.de/">freimoser.de</a> · <a href="https://www.linkedin.com/in/thomas-freimoser/">LinkedIn</a> · <a href="https://github.com/freimoser">GitHub</a>. Die anderen Viewer stehen im Fußbereich jeder Seite.</p>
 
 <h2 id="quellen">Woher die Inhalte stammen</h2>

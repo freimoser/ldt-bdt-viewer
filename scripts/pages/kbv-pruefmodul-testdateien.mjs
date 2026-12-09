@@ -70,12 +70,8 @@ ${DATEIEN.map(([f, d, g, inhalt]) => `<tr><td><code>${f}</code></td><td>${inhalt
 <p>${src("kbvLdk", "Verzeichnisliste", ABRUF)} Das Prüfmodul liegt in zwei Paketen vor, „praxis“ und „KV“, beide in Version 2.20.0.</p>
 
 <h2 id="pruefmodul">Das Prüfmodul: Pflicht in der Praxissoftware</h2>
-<ul>
-<li><strong>Immer eingebunden:</strong> Das LDK-Prüfmodul muss in allen Systemen zur Prüfung der exportierten bzw. zu importierenden Dateien eingebunden sein. ${src("faq", "Kap. 2")}</li>
-<li><strong>Standardmäßig an:</strong> Die Prüfung ist standardmäßig zu aktivieren, auch wenn Kunden sie ausschalten könnten. ${src("faq", "Kap. 2")}</li>
-<li><strong>Nicht alle Regeln:</strong> Regeln mit dem Status „SV“ gelten nur außerhalb der kassenärztlichen Versorgung und werden nicht im Prüfmodul der KBV geprüft. ${src("ldt3", "Kap. 6.5")}</li>
-<li><strong>Zertifizierung:</strong> Für die Zertifizierung reicht ein Hersteller LDT-Dateien zu festgelegten Prüffällen ein, benannt nach dem Muster <code>z01PF07.ldt</code>. Sie müssen fehlerfrei gegen das aktuelle Prüfschema der KBV validierbar sein. ${src("pruefpaket", "Kap. 1.5.3")}</li>
-</ul>
+<p>Das LDK-Prüfmodul muss in allen Systemen zur Prüfung der exportierten bzw. zu importierenden Dateien eingebunden sein. Die Prüfung ist standardmäßig zu aktivieren, auch wenn Kunden sie ausschalten könnten. ${src("faq", "Kap. 2")} Regeln mit dem Status „SV“ gelten nur außerhalb der kassenärztlichen Versorgung und werden nicht im Prüfmodul der KBV geprüft. ${src("ldt3", "Kap. 6.5")}</p>
+<p>Für die Zertifizierung reicht ein Hersteller LDT-Dateien zu festgelegten Prüffällen ein, benannt nach dem Muster <code>z01PF07.ldt</code>. Sie müssen fehlerfrei gegen das aktuelle Prüfschema der KBV validierbar sein. ${src("pruefpaket", "Kap. 1.5.3")}</p>
 
 <h2 id="testdateien">Die KBV-Testdateien für LDT 3.2.20</h2>
 <p>Das Archiv mit den Testdateien enthält in der Fassung vom 02.09.2026 neun LDT-Dateien. Ihre Namen beschreiben den Anwendungsfall:</p>

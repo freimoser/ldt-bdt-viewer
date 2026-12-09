@@ -42,7 +42,7 @@ ${heroHtml({
 })}
 <div class="prose">
 <h2 id="ausfuellen">Muster 10 und 10A ausfüllen: die Regeln der KBV</h2>
-<p>Für die Praxis entscheidend ist, was die KBV in ihren Erläuterungen zur Vordruckvereinbarung vorgibt. Muster 10 heißt dort „Überweisungsschein für in-vitro-diagnostische Auftragsleistungen“, Muster 10A „Anforderungsschein für Laboratoriumsuntersuchungen bei Laborgemeinschaften“. ${V("Muster 10 und 10A, S. 36–41")}</p>
+<p>Was beim Ausfüllen gilt, legt die KBV in ihren Erläuterungen zur Vordruckvereinbarung fest. Muster 10 heißt dort „Überweisungsschein für in-vitro-diagnostische Auftragsleistungen“, Muster 10A „Anforderungsschein für Laboratoriumsuntersuchungen bei Laborgemeinschaften“. ${V("Muster 10 und 10A, S. 36–41")}</p>
 <h3 id="beide-muster">Für beide Muster</h3>
 <ul>
 <li><strong>Gesundheitskarte im Quartal:</strong> Der Schein darf nur ausgestellt werden, wenn im betreffenden Quartal eine gültige elektronische Gesundheitskarte vorgelegt wurde. Ausnahmen sind zulässig, etwa wenn die Untersuchung dringend ist oder die Kassenzugehörigkeit zweifelsfrei bekannt ist.</li>
@@ -72,7 +72,7 @@ ${heroHtml({
 <p>${V("Muster 10, S. 36–39")}</p>
 
 <h2 id="was-gilt">Was abrechnungsrelevant ist</h2>
-<p>Die wichtigste Regel vorweg: Abrechnungsbegründend ist nur das Muster selbst, auf Papier oder digital, nicht der LDT-Auftrag. ${src("faq", "Kap. 2")} Der LDT-Auftrag überträgt die Anforderung maschinenlesbar an das Labor; das Muster bleibt der Beleg. Ein ausgedrucktes digitales Muster ist dabei kein gültiges Muster. ${src("faq", "Kap. 2")}</p>
+<p>Abrechnungsbegründend ist nur das Muster selbst, auf Papier oder digital, nicht der LDT-Auftrag. ${src("faq", "Kap. 2")} Der LDT-Auftrag überträgt die Anforderung maschinenlesbar an das Labor; das Muster bleibt der Beleg. Ein ausgedrucktes digitales Muster ist dabei kein gültiges Muster. ${src("faq", "Kap. 2")}</p>
 <ul>
 <li><strong>Keine Anlagen:</strong> In ein digitales Muster dürfen keine weiteren Dateien eingebettet werden. ${src("faq", "Kap. 2")}</li>
 <li><strong>Signatur:</strong> Die KBV nennt für digitale Muster eine geforderte qualifizierte elektronische Signatur (QES). ${src("faq", "Kap. 2")}</li>
@@ -94,7 +94,7 @@ ${heroHtml({
 ${figureHtml("ldt-viewer-auftrag.webp", "LDT-3-Laborauftrag im LDT & BDT Viewer: Richtung Auftrag von der Praxis an das Labor, angeforderte Untersuchungen Glukose, Hämoglobin und Kreatinin, Abrechnung GKV Laborgemeinschaft und Formular Muster 10A", "Ein LDT-3-Auftrag im Viewer: Die Zeile „Formular“ zeigt Muster 10A, abgeleitet aus Feld 4239 (Beispieldatei mit erfundenen Daten).", 1038, 1004)} Ausprobieren können Sie das mit der Beispieldatei <a href="${href("#beispiel=Z01_LDT3_Auftrag.ldt")}">Laborauftrag (Muster 10A)</a>.</p>
 
 <h2 id="laborgemeinschaft">Was ist eine Laborgemeinschaft?</h2>
-<p>Die LDT-Spezifikation nennt die Laborgemeinschaft als eine Art von Labor: eine Gemeinschaft, die für ihre Mitglieder Leistungen aus Abschnitt 32.2 des EBM bzw. Abschnitt M II der GOÄ erbringen kann. ${src("ldt3", "Kap. 3.5")} Genau für diese Anforderungen gibt es das Muster 10A; Aufträge an einen Laborfacharzt laufen über Muster 10. ${src("ldt3", "Regel E009")}</p>
+<p>Die LDT-Spezifikation nennt die Laborgemeinschaft als eine Art von Labor: eine Gemeinschaft, die für ihre Mitglieder Leistungen aus Abschnitt 32.2 des EBM bzw. Abschnitt M II der GOÄ erbringen kann. ${src("ldt3", "Kap. 3.5")} Für diese Anforderungen gibt es das Muster 10A; Aufträge an einen Laborfacharzt laufen über Muster 10. ${src("ldt3", "Regel E009")}</p>
 
 <h2 id="zertifizierung">Welche Software was können muss</h2>
 <p>Die KBV zertifiziert die Labordatenkommunikation in acht Bereichen, die eine Software frei kombinieren kann. ${src("faq", "Kap. 2")} Für Muster 10 und 10A gibt es je einen Bereich für Export (erstellen und versenden) und Import (empfangen und einlesen). Die KBV nennt als mögliche, nicht verbindliche Zuordnung:</p>
@@ -102,10 +102,10 @@ ${figureHtml("ldt-viewer-auftrag.webp", "LDT-3-Laborauftrag im LDT & BDT Viewer:
 <caption>Typische Zertifizierungsbereiche laut KBV</caption>
 <thead><tr><th scope="col">System</th><th scope="col">Typische Bereiche</th></tr></thead>
 <tbody>
-<tr><td>Praxisverwaltungssystem (PVS)</td><td>Digitales Muster 10 und 10A – Export, LDT-Auftrag – Export, LDT-Befund – Import</td></tr>
-<tr><td>Laborinformationssystem (LIS)</td><td>Digitales Muster 10 und 10A – Export und Import, LDT-Auftrag – Export und Import, LDT-Befund – Export</td></tr>
-<tr><td>Order-Entry-System</td><td>Digitales Muster 10 und 10A – Export, LDT-Auftrag – Export</td></tr>
-<tr><td>Scan-System</td><td>Digitales Muster 10 und 10A – Import, LDT-Auftrag – Export, LDT-Befund – Import</td></tr>
+<tr><td>Praxisverwaltungssystem (PVS)</td><td>Digitales Muster 10 und 10A (Export), LDT-Auftrag (Export), LDT-Befund (Import)</td></tr>
+<tr><td>Laborinformationssystem (LIS)</td><td>Digitales Muster 10 und 10A (Export und Import), LDT-Auftrag (Export und Import), LDT-Befund (Export)</td></tr>
+<tr><td>Order-Entry-System</td><td>Digitales Muster 10 und 10A (Export), LDT-Auftrag (Export)</td></tr>
+<tr><td>Scan-System</td><td>Digitales Muster 10 und 10A (Import), LDT-Auftrag (Export), LDT-Befund (Import)</td></tr>
 </tbody></table></div>
 <p>${src("faq", "Kap. 2")}</p>
 <p>Was in einer Auftragsdatei sonst noch steht, Satz für Satz, zeigt <a href="${href("was-ist-ldt/")}">Was ist LDT?</a>; wie Sie eine Datei öffnen, steht unter <a href="${href("ldt-datei-oeffnen/")}">LDT-Datei öffnen</a>.</p>

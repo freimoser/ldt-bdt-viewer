@@ -92,7 +92,7 @@ ${heroHtml({
   stand: STAND,
 })}
 <div class="prose">
-<p>Die Meldungen betreffen nicht die Laborwerte, sondern den Aufbau der Datei. Wie Sie sie finden, zeigt die Anleitung <a href="${href("ldt-datei-oeffnen/")}">LDT-Datei öffnen</a>. Grundregel: Korrigieren Sie den Inhalt nicht von Hand. Die Datei muss dort neu erzeugt werden, wo sie entstanden ist, bei einem Befund also beim Labor bzw. in dessen Software.</p>
+<p>Die Meldungen betreffen den Aufbau der Datei; die Laborwerte selbst bewertet der Viewer nicht. Wie Sie sie finden, zeigt die Anleitung <a href="${href("ldt-datei-oeffnen/")}">LDT-Datei öffnen</a>. Korrigieren Sie den Inhalt nicht von Hand: Die Datei muss dort neu erzeugt werden, wo sie entstanden ist, bei einem Befund also beim Labor bzw. in dessen Software.</p>
 
 ${figureHtml("ldt-viewer-pruefung-fehler.webp", "Fehler in einer LDT-Datei im LDT & BDT Viewer: Warnung Die Prüfung hat 1 Fehler gefunden, wahrscheinliche Ursache Die Datei wurde nach dem Erstellen verändert, und im Reiter Prüfung die Meldung Zeile 365: Die Prüfsumme in Feld 9300 passt nicht zum Dateiinhalt", "Der Reiter „Prüfung“ mit einem Fehlerbeispiel (erfundene Testdaten): Der Viewer nennt die wahrscheinliche Ursache, was zu tun ist, und jede Meldung mit Zeilennummer.")}
 
