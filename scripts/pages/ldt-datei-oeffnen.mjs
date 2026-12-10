@@ -96,7 +96,7 @@ ${heroHtml({
   stand: "26.10.2026",
 })}
 <div class="prose">
-<p>LDT steht für Labordatenträger: Mit diesem Format tauschen Labore und Arztpraxen Aufträge und Befundberichte aus. ${src("ldt2", "Kap. 1.1")} Was dahintersteckt, erklärt <a href="${href("was-ist-ldt/")}">Was ist LDT? Der Labordatenträger</a>. Hier geht es um die Praxis: Datei öffnen, Werte lesen, Probleme finden.</p>
+<p>LDT steht für Labordatenträger: Mit diesem Format tauschen Labore und Arztpraxen Aufträge und Befundberichte aus. ${src("ldt2", "Kap. 1.1")} Was dahintersteckt, erklärt <a href="${href("was-ist-ldt/")}">Was ist LDT? Der Labordatenträger</a>. Diese Seite zeigt, wie Sie die Datei öffnen, die Werte lesen und Probleme finden.</p>
 
 <h2 id="lichtdatei">Labordatei oder Lichtdatei? Zwei Formate mit der Endung .ldt</h2>
 <p>Nicht jede Datei mit der Endung .ldt ist ein Laborbefund. Leuchtenhersteller liefern die Lichtverteilung ihrer Leuchten im Format EULUMDAT aus, ebenfalls als .ldt. ${src("eulumdatFormat")} So unterscheiden Sie die beiden in einem Texteditor:</p>
@@ -168,8 +168,8 @@ ${figureHtml("ldt-viewer-laborbefund.webp", "LDT-Datei im LDT & BDT Viewer geöf
 <p>Zeigt der Viewer Fehler in der Datei, ist das Labor der richtige Ansprechpartner, denn die Datei muss beim Absender neu erzeugt werden. Ist sie fehlerfrei und kommt trotzdem nicht an, wenden Sie sich an den Hersteller Ihrer Praxissoftware. Nennen Sie Dateiname, Zeilennummer und den genauen Meldungstext. Der Viewer ersetzt nicht das LDK-Prüfmodul der KBV, das in allen Systemen eingebunden sein muss. ${src("faq", "Kap. 2")}</p>
 
 <h3>Datei für den Support anonymisieren</h3>
-<p>Schicken Sie für den Support möglichst keine echten Patientendaten. „Anonymisieren“ ersetzt Namen, Geburtsdaten, Adressen, Versichertennummern, Telefonnummern und Patientennummern, entfernt eingebettete LDT-3-Anhänge und lädt eine neue Datei herunter. Das ist wichtig, weil die AG LDT empfiehlt, immer eine PDF-Datei des Befundes einzubetten. ${src("ldt3", "Fußnote 7 zu Kap. 8.5")} Prüfen Sie die Kopie über „Anonymisierte Datei hier öffnen und prüfen“, vor allem Freitexte.</p>
-<p>Wichtig: Beim Anonymisieren berechnet der Viewer Längen, Satzlängen, Feld 9202 und die Prüfsumme neu. Solche Fehler fehlen in der Kopie also; legen Sie dann die Meldungstexte der Originaldatei bei.</p>
+<p>Schicken Sie für den Support möglichst keine echten Patientendaten. „Anonymisieren“ ersetzt Namen, Geburtsdaten, Adressen, Versichertennummern, Telefonnummern und Patientennummern, entfernt eingebettete LDT-3-Anhänge und lädt eine neue Datei herunter. Die Anhänge entfernt er, weil die AG LDT empfiehlt, immer eine PDF-Datei des Befundes einzubetten. ${src("ldt3", "Fußnote 7 zu Kap. 8.5")} Prüfen Sie die Kopie über „Anonymisierte Datei hier öffnen und prüfen“, vor allem Freitexte.</p>
+<p>Beim Anonymisieren berechnet der Viewer Längen, Satzlängen, Feld 9202 und die Prüfsumme neu. Solche Fehler fehlen in der Kopie also; legen Sie dann die Meldungstexte der Originaldatei bei.</p>
 </div>
 ${faqHtml(faq)}
 ${ctaHtml("LDT-Datei jetzt öffnen", "Ziehen Sie Ihren Laborbefund in den Viewer. Die Datei bleibt auf Ihrem Rechner.")}

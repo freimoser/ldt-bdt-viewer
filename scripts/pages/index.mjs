@@ -75,10 +75,10 @@ export default {
 <div class="brand">
 <div>
 <h1>LDT- und BDT-Dateien öffnen, lesen und prüfen</h1>
-<p class="tagline">Kostenloser LDT &amp; BDT Viewer für Laborbefunde und Praxisdaten-Exporte – direkt im Browser, ohne Upload</p>
+<p class="tagline">Kostenloser LDT &amp; BDT Viewer für Laborbefunde und Praxisdaten-Exporte, direkt im Browser und ohne Upload</p>
 </div>
 </div>
-<p class="privacy-badge"><span class="dot" aria-hidden="true"></span>100 % lokal – nichts wird hochgeladen</p>
+<p class="privacy-badge"><span class="dot" aria-hidden="true"></span>100 % lokal, nichts wird hochgeladen</p>
 </div>
 
 <section class="card" aria-labelledby="open-title">
@@ -104,7 +104,7 @@ export default {
 </ol>
 </details>
 <p><a href="${href("ohne-upload/")}">Wie das technisch funktioniert</a></p>
-<p class="privacy-warn"><strong>Zum Ausprobieren bitte keine echten Patientendaten</strong> – nehmen Sie die Beispieldateien unten. Gesundheitsdaten sind besonders geschützt (Art. 9 DSGVO), und Sie müssten einer fremden Website vertrauen. <a href="${href("ohne-upload/#rechtliches")}">Warum</a></p>
+<p class="privacy-warn"><strong>Zum Ausprobieren bitte keine echten Patientendaten.</strong> Nehmen Sie die Beispieldateien unten. Gesundheitsdaten sind besonders geschützt (Art. 9 DSGVO), und Sie müssten einer fremden Website vertrauen. <a href="${href("ohne-upload/#rechtliches")}">Warum</a></p>
 </div>
 </div>
 <div class="examples" role="group" aria-label="Beispieldateien">

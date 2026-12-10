@@ -82,7 +82,7 @@ function walkthrough() {
       const n = Number(r.fk);
       if (n >= 8100 && n <= 8299 && /^[A-Za-z]/.test(r.content)) return { struct: true, html: `kündigt das Objekt „${esc(r.content.replace(/_/g, " "))}“ an` };
       const why = WHY[r.fk] || WHY[n] || "";
-      return { struct: false, html: `<strong>${esc(r.label)}</strong>${why ? " – " + why : ""}` };
+      return { struct: false, html: `<strong>${esc(r.label)}</strong>${why ? ": " + why : ""}` };
     };
     const table = (from, to, caption) => `<div class="table-wrap"><table class="walk">
 <caption>${esc(caption)}</caption>
@@ -173,7 +173,7 @@ ${w.tail}
 
 <h2 id="wer">Welches Beispiel passt zu Ihrer Frage?</h2>
 <ul>
-<li><strong>MFA:</strong> „Ist der Befund vollständig?“ – Teilbefund und Laborbefund mit auffälligen Werten zeigen, woran Sie offene Werte und Markierungen erkennen.</li>
+<li><strong>MFA:</strong> „Ist der Befund vollständig?“ Teilbefund und Laborbefund mit auffälligen Werten zeigen, woran Sie offene Werte und Markierungen erkennen.</li>
 <li><strong>Ärztin oder Arzt:</strong> Ergebnisstatus, Normbereich und die Aufmerksamkeitsmeldung bei Extremwerten stehen im auffälligen Befund.</li>
 <li><strong>Praxis-IT und Support:</strong> Die Fehlerbeispiele zeigen typische Importprobleme wie falschen Zeichensatz, abgeschnittene Dateien oder geänderte Zeilenenden. Erklärungen dazu stehen unter <a href="${href("fehler/")}">Fehler in LDT-Dateien</a>.</li>
 <li><strong>Entwicklung:</strong> Objektaufbau, Pflichtfelder und Prüfsumme lassen sich an den Dateien nachvollziehen. Eigene Testdateien mit beliebig vielen Patienten erzeugt der <a href="${href("#generator")}">Generator im Viewer</a>; die Bedeutung jeder Kennung steht in der Referenz <a href="${href("feldkennungen/")}">Feldkennungen</a>.</li>

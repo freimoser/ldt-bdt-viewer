@@ -43,7 +43,7 @@ function walkthrough(dict) {
 <caption>${esc(caption)}</caption>
 <thead><tr><th scope="col">Zeile</th><th scope="col">So steht es in der Datei</th><th scope="col">Bedeutung</th></tr></thead>
 <tbody>
-${list.map((r) => `<tr><td>${r.line}</td><td><code>${esc(r.len)}<b>${esc(r.fk)}</b>${esc(r.content)}</code></td><td><strong>${esc(r.label)}</strong>${WHY[r.fk] ? " – " + WHY[r.fk] : ""}</td></tr>`).join("\n")}
+${list.map((r) => `<tr><td>${r.line}</td><td><code>${esc(r.len)}<b>${esc(r.fk)}</b>${esc(r.content)}</code></td><td><strong>${esc(r.label)}</strong>${WHY[r.fk] ? ": " + WHY[r.fk] : ""}</td></tr>`).join("\n")}
 </tbody></table></div>`;
   const first = rows.slice(0, second);
   const stamm = first.filter((r, i) => i < first.findIndex((x, k) => k > 0 && x.fk === "8000"));

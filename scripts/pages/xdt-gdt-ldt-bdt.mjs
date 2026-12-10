@@ -78,7 +78,7 @@ ${figureHtml("bdt-viewer-struktur.webp", "BDT-Datei im Reiter Struktur des LDT &
 </tbody>
 </table></div>
 <p>${src("gdt", "Kap. 2.6.2 und 3")} ${src("ldt2", "Kap. 2.3.3, 2.4.2 und 4.1")} ${src("ldt3", "Kap. 6.3, 9, Regel F003")} ${src("bdt3", "Kap. 3.4.1, 3.7.5 und Feldtabelle")}</p>
-<p>Praktisch heißt das: Ein Geburtsdatum aus einem BDT-Export lässt sich nicht unverändert in ein LDT-Feld übernehmen, Tag und Jahr stehen in umgekehrter Reihenfolge. Alle Kennungen mit Länge und Typ stehen in der Referenz <a href="${href("feldkennungen/")}">Feldkennungen</a>.</p>
+<p>Ein Geburtsdatum aus einem BDT-Export lässt sich deshalb nicht unverändert in ein LDT-Feld übernehmen, weil Tag und Jahr in umgekehrter Reihenfolge stehen. Alle Kennungen mit Länge und Typ stehen in der Referenz <a href="${href("feldkennungen/")}">Feldkennungen</a>.</p>
 
 <h2>Was die Formate unterscheidet</h2>
 <div class="table-wrap"><table>
@@ -112,7 +112,7 @@ ${figureHtml("bdt-viewer-struktur.webp", "BDT-Datei im Reiter Struktur des LDT &
 
 
 <h2>Welches Format hat meine Datei?</h2>
-<p>Entscheidend ist der Inhalt von Feld 8000, die Satzart. Öffnen Sie die Datei in einem Texteditor und suchen Sie die Zeilen, deren Zeichen 4 bis 7 „8000“ lauten. Die Ziffern dahinter sagen Ihnen, womit Sie es zu tun haben:</p>
+<p>Das Format erkennen Sie an Feld 8000, der Satzart. Öffnen Sie die Datei in einem Texteditor und suchen Sie die Zeilen, deren Zeichen 4 bis 7 „8000“ lauten. Die Ziffern dahinter sagen Ihnen, womit Sie es zu tun haben:</p>
 <div class="table-wrap"><table>
 <thead><tr><th scope="col">Satzart in Feld 8000</th><th scope="col">Format</th><th scope="col">Öffnen mit</th></tr></thead>
 <tbody>

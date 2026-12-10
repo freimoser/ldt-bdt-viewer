@@ -27,7 +27,7 @@ export const SITE = {
   origin: "https://freimoser.github.io",
   base: "/ldt-bdt-viewer/",
   name: "LDT & BDT Viewer",
-  tagline: "Labordaten und Praxisdaten-Exporte im Browser lesen – ohne Upload",
+  tagline: "Labordaten und Praxisdaten-Exporte im Browser lesen, ohne Upload",
   verification: "6pYvtFCnU7UFcQFajtMSkQ7tYMy3Z_Bt7teKiT5yKNg",
   themeColor: "#0f1419",
   author: { name: LEGAL.operator, url: LEGAL.url },
@@ -167,7 +167,7 @@ ${canonical}
 <meta property="og:image" content="${esc(url(ogImage(p)))}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(ogImage(p) === "og-image.png" ? "LDT & BDT Viewer – Labordaten und Praxisdaten-Exporte im Browser lesen, ohne Upload" : (p.ogTitle || p.title) + " – LDT & BDT Viewer")}">
+<meta property="og:image:alt" content="${esc(ogImage(p) === "og-image.png" ? "LDT & BDT Viewer: Labordaten und Praxisdaten-Exporte im Browser lesen, ohne Upload" : (p.ogTitle || p.title) + " – LDT & BDT Viewer")}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(ogTitle)}">
 <meta name="twitter:description" content="${esc(ogDesc)}">
@@ -229,7 +229,7 @@ ${TOOLS.map(([p, l]) => `<li><a href="https://freimoser.github.io/${p}/">${esc(l
 // Hinweisleiste unter dem Kopf jeder Seite: wie die Datei lokal bleibt und dass zum Testen keine echten Patientendaten gehören
 function trustStrip(path) {
   if (path === "ohne-upload/") return "";
-  return `<aside class="trust-strip" aria-label="Datenschutz-Hinweis"><p><span class="trust-ok"><span class="dot" aria-hidden="true"></span><a href="${href("ohne-upload/")}">Ihre Datei verlässt Ihren Browser nicht – so funktioniert’s</a></span><span class="trust-warn">Zum Testen bitte keine echten Patientendaten</span></p></aside>`;
+  return `<aside class="trust-strip" aria-label="Datenschutz-Hinweis"><p><span class="trust-ok"><span class="dot" aria-hidden="true"></span><a href="${href("ohne-upload/")}">Ihre Datei bleibt in Ihrem Browser. So funktioniert’s</a></span><span class="trust-warn">Zum Testen bitte keine echten Patientendaten</span></p></aside>`;
 }
 
 export function breadcrumbHtml(items) {

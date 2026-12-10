@@ -80,14 +80,14 @@ ${figureHtml("ohne-upload-ablauf.svg", "Ablaufdiagramm: Auf Ihrem Gerät liest d
 </ul>
 
 <h2 id="rechtliches">Warum keine echten Patientendaten zum Testen</h2>
-<p>Ob eine Datei technisch das Gerät verlässt, ist nur die eine Frage. Die andere ist, ob Sie Patientendaten für einen Test überhaupt verwenden dürfen. Die wichtigsten Vorschriften:</p>
+<p>Auch wenn die Datei das Gerät technisch nicht verlässt, bleibt die Frage, ob Sie Patientendaten für einen Test überhaupt verwenden dürfen. Dafür gelten diese Vorschriften:</p>
 <ul>
 <li><strong>Gesundheitsdaten sind besonders geschützt:</strong> Ihre Verarbeitung ist nach Art. 9 Abs. 1 DSGVO grundsätzlich untersagt. Eine der Ausnahmen ist die Verarbeitung für Diagnostik, Versorgung und Behandlung (Art. 9 Abs. 2 lit. h), durch oder unter der Verantwortung von Personen, die einem Berufsgeheimnis unterliegen (Art. 9 Abs. 3). ${src("dsgvo", "Art. 9")} Ein Website-Test ist keine Behandlung.</li>
 <li><strong>Zweckbindung:</strong> Personenbezogene Daten dürfen nur für festgelegte Zwecke erhoben und nicht in einer damit unvereinbaren Weise weiterverarbeitet werden. ${src("dsgvo", "Art. 5 Abs. 1 lit. b")}</li>
 <li><strong>Datenminimierung:</strong> Daten müssen auf das für den Zweck notwendige Maß beschränkt sein. ${src("dsgvo", "Art. 5 Abs. 1 lit. c")} Um eine Website auszuprobieren, sind keine echten Daten notwendig.</li>
 <li><strong>Schweigepflicht:</strong> Wer als Ärztin, Arzt oder Angehöriger eines anderen Heilberufs ein fremdes Geheimnis unbefugt offenbart, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft; das gilt auch für mitwirkende Personen wie das Praxisteam. ${src("stgb203", "Abs. 1 und 4")} Würde eine Datei doch übertragen, etwa weil eine Website manipuliert wurde, könnte genau das vorliegen.</li>
 </ul>
-<p>Deshalb: Zum Kennenlernen die <a href="${href("ldt-datei-beispiel/")}">Beispieldateien</a> nehmen. Wenn Sie einen Fehler in einer echten Datei melden möchten, erzeugt die Funktion „Anonymisieren“ im Viewer eine Kopie ohne Namen, Geburtsdaten, Anschriften und Anhänge; prüfen Sie die Kopie vor dem Weitergeben trotzdem selbst. Ob und wie ein Werkzeug im Praxisbetrieb eingesetzt wird, entscheidet die Praxis als Verantwortliche, am besten gemeinsam mit ihrem Datenschutzbeauftragten. Diese Seite ist keine Rechtsberatung.</p>
+<p>Zum Kennenlernen nehmen Sie deshalb die <a href="${href("ldt-datei-beispiel/")}">Beispieldateien</a>. Wenn Sie einen Fehler in einer echten Datei melden möchten, erzeugt die Funktion „Anonymisieren“ im Viewer eine Kopie ohne Namen, Geburtsdaten, Anschriften und Anhänge; prüfen Sie die Kopie vor dem Weitergeben trotzdem selbst. Ob und wie ein Werkzeug im Praxisbetrieb eingesetzt wird, entscheidet die Praxis als Verantwortliche, am besten gemeinsam mit ihrem Datenschutzbeauftragten. Diese Seite ist keine Rechtsberatung.</p>
 </div>
 ${faqHtml(faq)}
 ${ctaHtml("Mit einer Beispieldatei ausprobieren", "Im Viewer unter „Beispiel ausprobieren“ eine Datei mit erfundenen Daten öffnen. Auch sie bleibt in Ihrem Browser.")}

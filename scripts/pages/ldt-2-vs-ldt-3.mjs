@@ -33,7 +33,7 @@ ${heroHtml({
   minutes: 7,
 })}
 <div class="prose">
-<p>Für Praxen zählt vor allem: Zertifiziert wird bei der KBV nur noch LDT 3. Der LDT 2.0 ist kein Bestandteil des Verfahrens Labordatenkommunikation (LDK). ${src("faq", "Kap. 2")} Was LDT grundsätzlich ist und wie Auftrag und Befund laufen, erklärt die Seite <a href="${href("was-ist-ldt/")}">Was ist LDT?</a>.</p>
+<p>Die KBV zertifiziert nur noch LDT 3; LDT 2.0 gehört nicht zum Verfahren Labordatenkommunikation (LDK). ${src("faq", "Kap. 2")} Was LDT grundsätzlich ist und wie Auftrag und Befund laufen, erklärt die Seite <a href="${href("was-ist-ldt/")}">Was ist LDT?</a>.</p>
 
 <h2>Vergleichstabelle LDT 2 und LDT 3</h2>
 <div class="table-wrap"><table>
